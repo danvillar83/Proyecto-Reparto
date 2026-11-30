@@ -1,1 +1,1 @@
-Versión 2.2. Publicar todos los archivos juntos por HTTPS. Exportar respaldo anterior antes de actualizar. Estadísticas y Sábados en el menú. Datos locales.
+Versión 2.3. Publicar todos los archivos juntos por HTTPS. Exportar respaldo anterior antes de actualizar. Estadísticas y Sábados en el menú. Datos locales.

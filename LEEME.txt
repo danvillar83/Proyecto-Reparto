@@ -1,0 +1,3 @@
+Reparto Inteligente 2.0
+Publica todos los archivos de esta carpeta en un sitio HTTPS (por ejemplo GitHub Pages). Abre el sitio en Chrome o Safari e instala desde el menú. Activa modalidades en Ajustes. Exporta respaldo antes de migrar; restaura el JSON en la nueva ubicación. Los datos se guardan localmente. Feriados manuales. No hay sincronización ni suscripciones. Para ingresos de resumen diario usa cantidad 1 y monto total por concepto; por pedido usa cantidad 1 y valor del pedido. No dupliques registros. Las compensaciones de efectivo se registran manualmente en Cobros cuando afectan la liquidación.
+Versión 2.1: acceso directo a Modalidades desde Inicio y menú. Exporta un respaldo antes de actualizar.
